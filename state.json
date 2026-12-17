@@ -43,7 +43,7 @@
     "ETH": {
       "funding": "mid",
       "kimp": "mid",
-      "rsi": "high"
+      "rsi": "mid"
     },
     "SOL": {
       "funding": "mid",
@@ -53,7 +53,7 @@
     "XRP": {
       "funding": "mid",
       "kimp": "mid",
-      "rsi": "high"
+      "rsi": "mid"
     }
   }
 }
