@@ -13,7 +13,7 @@
     "ETH:oi_down": "2026-11-05T23:56:00+09:00",
     "ETH:oi_up": "2026-12-23T11:52:45+09:00",
     "ETH:rsi_high": "2026-12-31T12:37:14+09:00",
-    "ETH:rsi_low": "2026-12-17T01:00:03+09:00",
+    "ETH:rsi_low": "2027-01-02T18:39:07+09:00",
     "ETH:surge_down": "2026-11-21T00:47:10+09:00",
     "ETH:surge_up": "2026-12-10T00:24:58+09:00",
     "ETH:volume": "2027-01-02T07:09:53+09:00",
@@ -38,12 +38,12 @@
     "BTC": {
       "funding": "mid",
       "kimp": "mid",
-      "rsi": "low"
+      "rsi": "mid"
     },
     "ETH": {
       "funding": "mid",
       "kimp": "mid",
-      "rsi": "mid"
+      "rsi": "low"
     },
     "SOL": {
       "funding": "mid",
